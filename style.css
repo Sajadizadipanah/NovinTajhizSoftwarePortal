@@ -1,0 +1,24 @@
+@charset "UTF-8";
+:root{color-scheme:dark;--silver:#e8edf2;--blue:#58b9e8;--muted:rgba(232,237,242,.72)}
+*{box-sizing:border-box}html{min-height:100%;background:#111820}
+body{min-height:100vh;margin:0;display:flex;flex-direction:column;color:var(--silver);font-family:Vazirmatn,Tahoma,"Segoe UI",sans-serif;background:#111820;isolation:isolate}
+.background,.overlay{position:fixed;inset:0;pointer-events:none}
+.background{z-index:-2;background:url("images/LoginDark.png") center/cover no-repeat;transform:scale(1.015)}
+.overlay{z-index:-1;background:linear-gradient(110deg,rgba(7,12,18,.80),rgba(7,12,18,.64) 52%,rgba(7,12,18,.82))}
+.site-header{padding:22px clamp(20px,5vw,72px);border-bottom:1px solid #ffffff29;background:#0e141b85;backdrop-filter:blur(14px)}
+.brand{color:#fff;font-size:clamp(1rem,2vw,1.25rem);font-weight:700}
+.brand:before{content:"";display:inline-block;width:5px;height:1.15em;margin-left:12px;vertical-align:-.2em;border-radius:4px;background:var(--blue)}
+.main-content{flex:1;display:flex;align-items:center;justify-content:center;padding:clamp(48px,8vh,100px) 22px}
+.download-section{width:min(100%,720px);padding:clamp(26px,5vw,52px);border:1px solid #ffffff2b;background:#0c121995;backdrop-filter:blur(7px)}
+h1{margin:0 0 30px;padding-bottom:20px;border-bottom:1px solid #ffffff2e;color:#fff;font-size:clamp(1.55rem,4vw,2.35rem);line-height:1.6}
+.software-list{display:flex;flex-direction:column;margin:0;padding:0;list-style:none}
+.software-list li{border-bottom:1px solid #ffffff1c}.software-list li:last-child{border-bottom:0}
+.software-list a{position:relative;display:block;padding:15px 2px 15px 28px;color:#f5f8fbeB;font-size:clamp(1rem,2.3vw,1.12rem);line-height:1.8;text-decoration:none;overflow-wrap:anywhere;transition:color .18s,padding-right .18s}
+.software-list a:after{content:"←";position:absolute;left:3px;top:50%;color:var(--blue);opacity:0;transform:translate(5px,-50%);transition:.18s}
+.software-list a:hover,.software-list a:focus-visible{padding-right:10px;color:#fff}
+.software-list a:hover:after,.software-list a:focus-visible:after{opacity:1;transform:translate(0,-50%)}
+.software-list a:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.empty-state{padding:12px 2px;color:var(--muted);font-size:.95rem}
+.site-footer{padding:16px 24px 20px;color:#e8edf28f;font-size:.8rem;text-align:center}
+@media(max-width:600px){.site-header{padding:18px 20px}.main-content{align-items:flex-start;padding:9vh 16px 48px}.download-section{padding:24px 20px;background:#0c1219b8}h1{margin-bottom:18px}.software-list a{padding-top:13px;padding-bottom:13px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition-duration:.01ms!important}}
